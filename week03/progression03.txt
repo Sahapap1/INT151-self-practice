@@ -1,0 +1,12 @@
+#1 Object in Array 
+
+Object in Array
+สร้าง array products ที่เก็บ object สินค้าอย่างน้อย 3 ชิ้น โดยแต่ละ object มี
+
+id (number) ,name (string), price (number)
+
+เขียนฟังก์ชัน findProductById(id) ที่คืนค่า object สินค้าที่ตรงกับ id
+
+เขียนฟังก์ชัน getTotalPrice(products) ที่คืนค่าผลรวมของราคาสินค้าทั้งหมด
+
+=================================================================================
