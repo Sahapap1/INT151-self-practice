@@ -1,0 +1,22 @@
+1.เขียนฟังก์ชั่นรับ obj และเพิ่ม key กับ value ให้กับ obj ที่รับเข้ามา 
+
+การ เข้าถึงและเพิ่ม property ของ object ด้วย obj[key] (dynamic property access)
+
+การ คืนค่า object หลังแก้ไข เพื่อให้ใช้ผลลัพธ์ต่อได้
+
+เข้าใจว่า object ใน JS เป็น reference type → เวลาแก้ไขจะกระทบ object ต้นฉบับ
+
+
+2.เขียนฟังก์ชั่นรับ obj เข้ามา 2 obj แล้วนำมารวมกันให้เป็น obj เดียวกัน
+
+การใช้ spread operator (...) เพื่อ copy และรวมค่า object
+
+ความเข้าใจเรื่อง การ overwrite property → ถ้า key ซ้ำกัน ค่าใน obj2 จะทับค่าใน obj1
+
+3.เขียนฟังก์ชั่นรับความยาวของ array และ value ที่ต้องการใส่ใน array แล้วทำการสร้าง array ตามความยาวที่รับเข้ามาแล้วใส่ค่าทั้งหมด ตาม value ที่รับเข้ามา
+
+การสร้าง array ด้วย new Array(length)
+
+การใช้ .fill(value) เพื่อใส่ค่าเริ่มต้นให้ทุก element ของ array
+
+ความเข้าใจการทำงานของ array methods 
